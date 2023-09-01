@@ -22,9 +22,9 @@ Here is a list of pages within the Dataset Tools, each designed to assist you in
 
 4. [Resize Images](https://github.com/Particle1904/DatasetHelpers/wiki/Resize-Images-Page): Quickly resize your images to fit your dataset requirements.
 
-5. [Generate Tags](link-to-generate-tags): Automatically generate tags for your images using machine learning and save to .txt files.
+5. [Generate Tags](https://github.com/Particle1904/DatasetHelpers/wiki/Generate-Tags-Page): Automatically generate tags for your images using machine learning and save to .txt files.
 
-6. [Process Captions](link-to-process-captions): Simple feature for search and replace for .caption files.
+6. [Process Captions](https://github.com/Particle1904/DatasetHelpers/wiki/Process-Captions-Page): Simple feature for search and replace for .caption files.
 
 7. [Process Tags](link-to-process-tags): Refine and enhance image tags with advanced processing.
 
