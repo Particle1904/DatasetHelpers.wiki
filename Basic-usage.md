@@ -16,7 +16,7 @@ Here is a list of pages within the Dataset Tools, each designed to assist you in
 
 2. [Sort Images](https://github.com/Particle1904/DatasetHelpers/wiki/Sort-Images-Page): Organize your images with ease using this feature, which allows you to sort them based on various criteria.
 
-3. [Content Aware Crop](link-to-content-aware-crop): Automatically crop images to focus on the person or character; only really useful for photography.
+3. [Content Aware Crop](https://github.com/Particle1904/DatasetHelpers/wiki/Content-Aware-Crop-Page): Automatically crop images to focus on the person or character; only really useful for photography.
 
 4. [Resize Images](link-to-resize-images): Quickly resize your images to fit your dataset requirements.
 
