@@ -14,7 +14,7 @@ Here is a list of pages within the Dataset Tools, each designed to assist you in
 
 1. Welcome Page: The starting page of the application; with buttons to open various web pages related to the dataset tools.
 
-<img src="https://github.com/Particle1904/DatasetHelpers/assets/6633799/0fb75a1a-4c82-47f9-8875-83ccb01e5ced" width="1024px">
+<img src="https://github.com/Particle1904/DatasetHelpers/assets/6633799/3b30e19d-25fc-4be7-a559-6a750f1c9181" width="1024px">
 
 2. [Sort Images](https://github.com/Particle1904/DatasetHelpers/wiki/Sort-Images-Page): Organize your images with ease using this feature, which allows you to sort them based on various criteria.
 
