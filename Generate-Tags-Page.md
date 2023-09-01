@@ -40,6 +40,12 @@ When using the "Generate Tags" feature, you can customize the following options:
 
 3. **Generate Tags:** Click the "Generate" button to initiate the tag generation process.
 
+## Example
+
+![GenerateTagsPage](https://github.com/Particle1904/DatasetHelpers/assets/6633799/3d88939d-c514-413e-8a68-1f1a748f7747)
+
+The "Generate Tags" feature is a valuable tool for enriching your dataset with relevant tags, but remember to review and refine generated tags to ensure accuracy and consistency.
+
 ## Tips
 
 - Experiment with different threshold values to find the right balance between tag coverage and avoiding false positives.
@@ -47,9 +53,3 @@ When using the "Generate Tags" feature, you can customize the following options:
 - For photographs, consider lower values like 0.20 or 0.25, but beware of potential false positives.
 - For larger datasets (300+ images), higher threshold values (e.g., 0.5-0.6) may help reduce false positives.
 - _Its usually better to have missing tags instead of having wrong or misleading ones; having wrong tags could mean that your model needs to be trained for longer_.
-
-## Example
-
-![GenerateTagsPage](https://github.com/Particle1904/DatasetHelpers/assets/6633799/3d88939d-c514-413e-8a68-1f1a748f7747)
-
-The "Generate Tags" feature is a valuable tool for enriching your dataset with relevant tags, but remember to review and refine generated tags to ensure accuracy and consistency.
