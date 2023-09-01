@@ -26,7 +26,7 @@ When using the "Content Aware Crop" feature, you can customize the following opt
 
 7. **Minimum Original Image Size to Apply Sharpen Sigma:** Define the minimum original image size to which the Sharpen Sigma option will be applied.
 
-## How To Use
+## Usage
 
 1. **Select Input and Output Folders:** Start by specifying the input folder containing your images and the output folder where the cropped images will be saved.
 
