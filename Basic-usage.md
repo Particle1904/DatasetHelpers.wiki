@@ -12,7 +12,7 @@ Welcome to the Dataset Tools Wiki! This page will guide you through the basic us
 
 Here is a list of pages within the Dataset Tools, each designed to assist you in different aspects of your dataset creation and management:
 
-1. [Welcome Page](link-to-welcome-page): The starting page of the application; with buttons to open various web pages related to the dataset tools.
+1. Welcome Page: The starting page of the application; with buttons to open various web pages related to the dataset tools.
 
 2. [Sort Images](link-to-sort-images): Organize your images with ease using this feature, which allows you to sort them based on various criteria.
 
