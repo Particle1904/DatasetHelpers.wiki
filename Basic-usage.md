@@ -14,6 +14,8 @@ Here is a list of pages within the Dataset Tools, each designed to assist you in
 
 1. Welcome Page: The starting page of the application; with buttons to open various web pages related to the dataset tools.
 
+<img src="https://github.com/Particle1904/DatasetHelpers/assets/6633799/0fb75a1a-4c82-47f9-8875-83ccb01e5ced" width="400px">
+
 2. [Sort Images](https://github.com/Particle1904/DatasetHelpers/wiki/Sort-Images-Page): Organize your images with ease using this feature, which allows you to sort them based on various criteria.
 
 3. [Content Aware Crop](https://github.com/Particle1904/DatasetHelpers/wiki/Content-Aware-Crop-Page): Automatically crop images to focus on the person or character; only really useful for photography.
