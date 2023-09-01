@@ -22,7 +22,7 @@ When using the "Content Aware Crop" feature, you can customize the following opt
 
 5. **Lanczos Sampler Radius:** Set the Lanczos sampler radius for image resizing; higher values takes a lot longer to process but could potentially keep more details from the original image.
 
-6. **Sharpen Sigma (Checkbox Option):** Enable this option when downscaling very large images (e.g., 4K to 512x512) to enhance image quality.
+6. **Sharpen Sigma:** Enable this option when downscaling very large images (e.g., 4K to 512x512) to enhance image quality.
 
 7. **Minimum Original Image Size to Apply Sharpen Sigma:** Define the minimum original image size to which the Sharpen Sigma option will be applied.
 
