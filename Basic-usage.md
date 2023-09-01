@@ -18,7 +18,7 @@ Here is a list of pages within the Dataset Tools, each designed to assist you in
 
 3. [Content Aware Crop](https://github.com/Particle1904/DatasetHelpers/wiki/Content-Aware-Crop-Page): Automatically crop images to focus on the person or character; only really useful for photography.
 
-4. [Resize Images](link-to-resize-images): Quickly resize your images to fit your dataset requirements.
+4. [Resize Images](https://github.com/Particle1904/DatasetHelpers/wiki/Resize-Images-Page): Quickly resize your images to fit your dataset requirements.
 
 5. [Generate Tags](link-to-generate-tags): Automatically generate tags for your images using machine learning and save to .txt files.
 
