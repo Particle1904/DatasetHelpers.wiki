@@ -10,7 +10,7 @@ Using this page, you can:
 
 2. **Create a Backup:** Before processing your images further, it is highly recommended to create a backup of your dataset. This precautionary step ensures that you don't accidentally lose any valuable data when processing the dataset further with other pages.
 
-## How to Use
+## Usage
 
 1. **Select Input and Output Folders:** Begin by specifying the input folder containing your unsorted images and the output folder where the sorted images will be saved.
 
