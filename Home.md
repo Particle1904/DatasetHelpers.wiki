@@ -14,7 +14,7 @@ Download the following Runtimes:
 
 [Download the latest release](https://github.com/Particle1904/DatasetHelpers/releases) and extract to the desired folder, then open the Dataset Processor Desktop.exe.
 
-Open the 'Dataset Processor Tools.exe' file to open the application. And don't forget to install the runtimes above!
+Open the Dataset Processor Tools.exe file to open the application. And don't forget to install the runtimes above!
 
 ![Exe](https://github.com/Particle1904/DatasetHelpers/assets/6633799/00e20b66-e8b9-4d9e-a1d8-a61bd9039217)
 
