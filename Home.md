@@ -12,7 +12,11 @@ Download the following Runtimes:
 - [.NET Desktop Runtime 7.0.4 or newer](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
 - [Visual C++ Redistributable for Visual Studio 2019 for running the Model](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 
+
 [Download the latest release](https://github.com/Particle1904/DatasetHelpers/releases) and extract to the desired folder, then open the Dataset Processor Desktop.exe.
+
+Open the 'Dataset Processor Tools.exe' file to open the application. And don't forget to install the runtimes above, they are absolutely required.
+![Exe](https://github.com/Particle1904/DatasetHelpers/assets/6633799/00e20b66-e8b9-4d9e-a1d8-a61bd9039217)
 
 ## Section 2: Contributing
 Contributions to the Dataset Processor Tools are welcome. If you would like to contribute, fork this repository, make your changes, and create a pull request.
