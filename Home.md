@@ -17,6 +17,12 @@ Open the Dataset Processor Tools.exe file to open the application. And don't for
 
 ![Exe](https://github.com/Particle1904/DatasetHelpers/assets/6633799/00e20b66-e8b9-4d9e-a1d8-a61bd9039217)
 
+For Linux users: The DatasetProcessor.Desktop file is the application, run it through the terminal.
+
+``chmod +x DatasetProcessor.Desktop``
+then
+``./DatasetProcessor.Dekstop``
+
 ## Section 2: Contributing
 Contributions to the Dataset Processor Tools are welcome. If you would like to contribute, fork this repository, make your changes, and create a pull request.
 
