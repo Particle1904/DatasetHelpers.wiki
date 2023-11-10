@@ -6,7 +6,6 @@ Dataset Processor Tools is a versatile toolkit designed to streamline the proces
 - [Section 2: Contributing](#section-2-contributing)
 
 ## Section 1: Installation
-**Currently only Windows is supported.**
 
 Download the following Runtimes:
 - [.NET Desktop Runtime 7.0.4 or newer](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
